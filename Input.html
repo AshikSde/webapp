@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table>
+        <tr>
+            <td><p>Value 01</p></td>
+            <td><input type="text" id="v1"></td>
+        </tr>
+        <tr>
+            <td><p>Value 02</p></td>
+            <td><input type="text" id="v2"></td>
+        </tr>
+    </table>
+
+    <button onclick="calculate()">Calculate</button>
+
+    <br><br>
+
+    addition: <input type="text" id="add" readonly><br><br>
+    Subtraction: <input type="text" id="sub" readonly><br><br>
+    Multiplication: <input type="text" id="mul" readonly><br><br>
+    Division: <input type="text" id="div" readonly><br><br>
+
+    <script>
+        function calculate() {
+            let val1 = parseFloat(document.getElementById("v1").value);
+            let val2 = parseFloat(document.getElementById("v2").value);
+
+            
+            document.getElementById("add").value = val1 + val2;
+            document.getElementById("sub").value = val1 - val2;
+            document.getElementById("mul").value = val1 * val2;
+            document.getElementById("div").value = val2 !== 0 ? val1 / val2 : "Cannot divide by zero";
+
+            console.log("Results:", val1 + val2, val1 - val2, val1 * val2, val1 / val2, );
+        }
+    </script>
+
+</body>
+</html>
